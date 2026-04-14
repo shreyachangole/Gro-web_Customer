@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+*.log
+src/assets
+public/assets
+*.png
+*.jpg
+*.jpeg
+*.webp
